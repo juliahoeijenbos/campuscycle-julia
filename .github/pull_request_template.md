@@ -27,3 +27,4 @@
 ## AI note: what I asked AI, and what I checked
 
 <!-- Write what you asked an AI tool and how you checked its answer. If you used no AI, write: No AI used. -->
+No AI used
